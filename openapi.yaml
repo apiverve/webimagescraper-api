@@ -119,7 +119,10 @@ paths:
               properties:
                 url:
                   type: string
-                  description: The URL of the website you want to scrape images from
+                  description: >-
+                    The URL of the website you want to scrape images from (a
+                    full URL or a bare domain such as example.com; https:// is
+                    assumed when no scheme is given)
                 maxlinks:
                   type: integer
                   description: The limit of image URLs returned from your query
