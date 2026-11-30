@@ -11,7 +11,7 @@ namespace APIVerve.API.WebsiteImagesScraper
     public class WebsiteImagesScraperQueryOptions
     {
         /// <summary>
-        /// The URL of the website you want to scrape images from
+        /// The URL of the website you want to scrape images from (a full URL or a bare domain such as example.com; https:// is assumed when no scheme is given)
         /// </summary>
         [JsonProperty("url")]
         public string Url { get; set; }

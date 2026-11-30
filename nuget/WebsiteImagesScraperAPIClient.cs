@@ -67,7 +67,7 @@ namespace APIVerve.API.WebsiteImagesScraper
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "url", new ValidationRule { Type = "string", Required = true, Format = "url" } },
+            { "url", new ValidationRule { Type = "string", Required = true } },
             { "maxlinks", new ValidationRule { Type = "integer", Required = false, Min = 1, Max = 100 } },
             { "includequery", new ValidationRule { Type = "boolean", Required = false } }
         };
