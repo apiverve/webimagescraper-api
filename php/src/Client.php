@@ -34,7 +34,7 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'url' => ['type' => 'string', 'required' => true, 'format' => 'url'],
+        'url' => ['type' => 'string', 'required' => true],
         'maxlinks' => ['type' => 'integer', 'required' => false, 'min' => 1, 'max' => 100],
         'includequery' => ['type' => 'boolean', 'required' => false]
     ];
