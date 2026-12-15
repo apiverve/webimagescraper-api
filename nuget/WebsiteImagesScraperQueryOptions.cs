@@ -23,7 +23,7 @@ namespace APIVerve.API.WebsiteImagesScraper
         public int? Maxlinks { get; set; }
 
         /// <summary>
-        /// Keep query strings on the scraped image URLs instead of trimming them
+        /// Keep query strings on the scraped image URLs instead of trimming them. When false, an image-resizer URL such as /_next/image?url=... is replaced by the image it wraps
         /// </summary>
         [JsonProperty("includequery")]
         public bool? Includequery { get; set; }
