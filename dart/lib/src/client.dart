@@ -51,7 +51,7 @@ final _formatPatterns = {
 /// Parameters:
 /// * [url] (required) - The URL of the website you want to scrape images from (a full URL or a bare domain such as example.com; https:// is assumed when no scheme is given)
 /// * [maxlinks] - The limit of image URLs returned from your query [min: 1, max: 100]
-/// * [includequery] - Keep query strings on the scraped image URLs instead of trimming them
+/// * [includequery] - Keep query strings on the scraped image URLs instead of trimming them. When false, an image-resizer URL such as /_next/image?url=... is replaced by the image it wraps
 class WebimagescraperClient {
   final String apiKey;
   final String baseUrl;
